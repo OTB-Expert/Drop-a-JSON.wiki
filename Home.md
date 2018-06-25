@@ -1,10 +1,10 @@
 _You might be also interested in our [ANY Company](https://github.com/profimedica/Templater/wiki/Ajuro-Template-Processor) - A company listing website._
 
-_You might be also interested in our [Euro Jobit](https://github.com/profimedica/Templater/wiki/Ajuro-Template-Processor) - A company listing website._
+_You might be also interested in our [Euro Jobit](https://github.com/profimedica/Templater/wiki/Ajuro-Template-Processor) - A job listing website._
 
-_You might be also interested in our [THEY Network](https://github.com/profimedica/Templater/wiki/Ajuro-Template-Processor) - A company listing website._
+_You might be also interested in our [THEY Network](https://github.com/profimedica/Templater/wiki/Ajuro-Template-Processor) - A professional news feed._
 
-_You might be also interested in our [OTB Expert IT](https://github.com/profimedica/Templater/wiki/Ajuro-Template-Processor) - A company listing website._
+_You might be also interested in our [OTB Expert IT](https://github.com/profimedica/Templater/wiki/Ajuro-Template-Processor) - One of thousends of IT companies._
 
 Version 1.0
 
