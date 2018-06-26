@@ -6,7 +6,7 @@ _You might be also interested in our [Euro Jobit](https://otb.expert/eurojobit.c
 
 _You might be also interested in our [THEY Network](https://otb.expert/they.network) - A professional news feed._
 
-_You might be also interested in our [OTB Expert IT](https://otb.expert/otb.expert) - One of thousends of IT companies._
+_You might be also interested in our [OTB Expert IT](https://otb.expert/otb.expert) - One of thousands of IT companies._
 
 Version 1.0
 
